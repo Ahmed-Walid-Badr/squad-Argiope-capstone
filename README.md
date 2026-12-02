@@ -3,11 +3,10 @@
 ## 1. Squad Roster & Mandatory Role Matrix
 | Member Name | GitHub Username | Assigned Squad Role | Primary Module Ownership |
 | :--- | :--- | :--- | :--- |
-| [Ahmed Walid] | `@Ahmed-Walid-Badr` | Product & UI/UX Lead | Wireframes, Semantic HTML, Responsive CSS |
-| [Youssef Mohmaed] | `@yoyomosman2015-dotcom` | Frontend State & Logic Lead | JS DOM/Events, `localStorage`, Client State |
-| [Mahmoud Waleed] | `@mahmoud-soliman-mas` | Backend & Data Lead | Data Modeling, JSON Schemas, Future API & DB |
-| [Ahmed Walid] | `@Ahmed-Walid-Badr` | Git & QA Release Lead | Repo Governance, Branch Protection, PR Reviews |
-
+| Ahmed Walid | `@Ahmed-Walid-Badr` | Product & UI/UX Lead | Wireframes, Semantic HTML, Responsive CSS |
+| Youssef Mohamed | `@yoyomosman2015-dotcom` | Frontend State & Logic Lead | JS DOM/Events, `localStorage`, Client State |
+| Mahmoud Waleed | `@mahmoud-soliman-mas` | Backend & Data Lead | Data Modeling, JSON Schemas, Future API & DB |
+| Ahmed Walid | `@Ahmed-Walid-Badr` | Git & QA Release Lead | Repo Governance, Branch Protection, PR Reviews |
 
 2. Problem Statement
 High school students (ages 15–18) and first-year university students often struggle to choose the right Computer Science career track (such as Web Development, Data Science, AI, or Cybersecurity) due to a lack of structured guidance and practical exploration tools. At the same time, fresh graduates and beginner students face difficulty finding real-world collaborative projects to build hands-on experience and showcase their skills before entering the job market. This web application combines CS PathFinder (an interactive career track explorer and roadmap guide) with a Project Marketplace (a platform connecting learners and beginners with practical project opportunities) in one unified ecosystem.
