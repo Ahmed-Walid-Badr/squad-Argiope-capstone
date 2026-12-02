@@ -3,10 +3,10 @@
 ## 1. Squad Roster & Mandatory Role Matrix
 | Member Name | GitHub Username | Assigned Squad Role | Primary Module Ownership |
 | :--- | :--- | :--- | :--- |
-| [Ahmed Walid] | `@Ahmed-Walid-Badr` | Product & UI/UX Lead | Wireframes, Semantic HTML, Responsive CSS |
-| [Youssef Mohmaed] | `@yoyomosman2015-dotcom` | Frontend State & Logic Lead | JS DOM/Events, `localStorage`, Client State |
-| [Mahmoud Waleed] | `@mahmoud-soliman-mas` | Backend & Data Lead | Data Modeling, JSON Schemas, Future API & DB |
-| [Ahmed Walid] | `@Ahmed-Walid-Badr` | Git & QA Release Lead | Repo Governance, Branch Protection, PR Reviews |
+| Ahmed Walid | `@Ahmed-Walid-Badr` | Product & UI/UX Lead | Wireframes, Semantic HTML, Responsive CSS |
+| Youssef Mohamed | `@yoyomosman2015-dotcom` | Frontend State & Logic Lead | JS DOM/Events, `localStorage`, Client State |
+| Mahmoud Waleed | `@mahmoud-soliman-mas` | Backend & Data Lead | Data Modeling, JSON Schemas, Future API & DB |
+| Ahmed Walid | `@Ahmed-Walid-Badr` | Git & QA Release Lead | Repo Governance, Branch Protection, PR Reviews |
 
 
 2. Problem Statement
